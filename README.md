@@ -52,6 +52,11 @@
 <table>
 <tr><th>🚀 Proyecto</th><th>Descripción</th><th>Tecnología</th></tr>
 <tr>
+<td align="center"><h3>🌐</h3><a href="https://github.com/duvanrohe04-dotcom/duvanweb"><b>duvanweb</b></a></td>
+<td align="center">Mi página web personal<br/><a href="https://drweb.sbs.mom"><b>🔗 drweb.sbs.mom</b></a></td>
+<td align="center"><img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML"/></td>
+</tr>
+<tr>
 <td align="center"><h3>💈</h3><a href="https://github.com/duvanrohe04-dotcom/barberia"><b>barberia</b></a></td>
 <td align="center">Agenda de citas para barbería</td>
 <td align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/></td>
